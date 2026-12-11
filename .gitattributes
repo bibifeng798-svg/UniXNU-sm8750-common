@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.toml text eol=lf
+*.dts text eol=lf
+*.dtsi text eol=lf
+series text eol=lf
